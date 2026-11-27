@@ -44,7 +44,7 @@ service cloud.firestore {
           && data.team == 'General'
           && data.score is int
           && data.score >= 0
-          && data.score <= 100
+          && data.score <= 500
           && data.updatedAt is string;
       }
 
