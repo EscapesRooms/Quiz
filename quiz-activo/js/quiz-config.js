@@ -1,5 +1,5 @@
 // Cambia este import para elegir el banco activo.
-import { questions as activeQuestions, quizId as activeQuizId, defaultLanguage } from "./questions - Montse.js";
+import { questions as activeQuestions, quizId as activeQuizId, defaultLanguage } from "./questions - Miriam.js";
 
 const supportedLanguages = ["es", "ca"];
 const requestedLanguage = new URLSearchParams(location.search).get("lang");
